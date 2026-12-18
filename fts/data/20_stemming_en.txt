@@ -1,0 +1,9 @@
+Stemming in English
+
+Stemming reduces inflected words to a common stem, so that a query for "connection" also matches "connected", "connecting" and "connections". This improves recall, especially for short queries.
+
+The Porter stemming algorithm, published by Martin Porter in 1980, removes suffixes in five steps. Each step applies rules that depend on the measure of the remaining stem, which counts vowel-consonant sequences. For example, "generalizations" becomes "gener" and "running" becomes "run".
+
+Porter later created Snowball, a small language for writing stemming algorithms, and published stemmers for many languages, including Russian, German and French.
+
+Stemming is fast and needs no dictionary, but it sometimes conflates unrelated words or fails to join irregular forms such as "ran" and "run". Lemmatization uses a dictionary and morphological analysis to return the dictionary form of a word.

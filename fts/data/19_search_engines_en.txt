@@ -1,0 +1,9 @@
+Search Engines and Inverted Indexes
+
+A full-text search engine answers keyword queries over a large collection of documents. Scanning every document for every query is far too slow, so search engines build an inverted index in advance.
+
+The inverted index maps each term to a posting list: the identifiers of the documents that contain the term, usually together with term frequencies and positions. Posting lists are sorted by document identifier, which allows the engine to intersect them for conjunctive queries in linear time.
+
+Before indexing, documents pass through an analysis pipeline. The text is split into tokens, tokens are converted to lower case, stop words such as "the" and "of" are removed, and the remaining words are reduced to their stems.
+
+Matching documents are then ranked. The BM25 ranking function, developed for the Okapi system, remains the default similarity in Apache Lucene and Elasticsearch.
